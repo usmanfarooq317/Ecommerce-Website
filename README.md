@@ -9,7 +9,6 @@ A complete e-commerce solution for t-shirts and trousers with modern web technol
 - **Product Catalog**: Browse t-shirts and trousers with filtering options
 - **Product Details**: View detailed product information with size and color selection
 - **WhatsApp Integration**: Direct purchase through WhatsApp with pre-filled product details
-- **Shopping Cart**: Add multiple items and manage cart contents
 - **Additional Pages**: Shipping info, returns policy, size guide, FAQ
 
 ### Admin Features
@@ -97,7 +96,7 @@ cp .env.example .env
 
 Update `.env` file with your database credentials:
 ```env
-DATABASE_URL="postgresql://postgres:usman123@localhost:5432/ecommerce_db"
+DATABASE_URL="postgresql://postgres:password@localhost:5432/ecommerce_db"
 JWT_SECRET="your-super-secret-jwt-key-here"
 ```
 
