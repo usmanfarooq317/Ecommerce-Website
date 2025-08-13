@@ -1,0 +1,38 @@
+{
+  "name": "stylehub-ecommerce",
+  "version": "1.0.0",
+  "description": "Complete e-commerce solution for t-shirts and trousers with NestJS backend and HTML/CSS frontend",
+  "main": "index.js",
+  "scripts": {
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "echo 'Frontend uses vanilla HTML/CSS/JS - no installation needed'",
+    "setup": "npm run install-backend",
+    "start-backend": "cd backend && npm run start:dev",
+    "start-frontend": "cd frontend && python3 -m http.server 8080",
+    "build-backend": "cd backend && npm run build",
+    "migrate": "cd backend && npx prisma migrate dev",
+    "generate": "cd backend && npx prisma generate"
+  },
+  "keywords": [
+    "ecommerce",
+    "nestjs",
+    "prisma",
+    "postgresql",
+    "html",
+    "css",
+    "javascript",
+    "whatsapp",
+    "admin-panel"
+  ],
+  "author": "StyleHub Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stylehub/ecommerce-website"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  }
+}
+

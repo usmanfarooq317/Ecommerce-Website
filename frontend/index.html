@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Premium Fashion Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <h1>StyleHub</h1>
+                    </div>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#products" class="nav-link">Products</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="pages/shipping.html" class="nav-link">Shipping</a></li>
+                        <li><a href="pages/size-guide.html" class="nav-link">Size Guide</a></li>
+                    </ul>
+                    
+                    
+                        
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Premium Fashion for Modern Lifestyle</h1>
+                    <p>Discover our curated collection of high-quality t-shirts and trousers designed for comfort, style, and durability. Express your unique style with StyleHub.</p>
+                    <div class="hero-actions">
+                        <a href="#products" class="btn btn-primary">
+                            <i class="fas fa-shopping-bag"></i>
+                            Shop Now
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-placeholder">
+    <img src="data:image/png;base64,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" 
+         alt="Hero Image" 
+         style="max-width:100%; height:auto;">
+</div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card" onclick="filterProducts('t-shirt')">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>T-Shirts</h3>
+                    <p>Comfortable and stylish t-shirts for everyday wear. Made from premium cotton with modern fits.</p>
+                    <a href="#products" class="btn btn-outline">Browse T-Shirts</a>
+                </div>
+                
+                <div class="category-card" onclick="filterProducts('trouser')">
+                    <div class="category-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Trousers</h3>
+                    <p>Premium trousers and pants for both casual and formal occasions. Perfect fit guaranteed.</p>
+                    <a href="#products" class="btn btn-outline">Browse Trousers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="products-header">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" onclick="filterProducts('all')">All Products</button>
+                    <button class="filter-tab" onclick="filterProducts('t-shirt')">T-Shirts</button>
+                    <button class="filter-tab" onclick="filterProducts('trouser')">Trousers</button>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here -->
+                <div class="loading">Loading products...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose StyleHub?</h2>
+                    <p>At StyleHub, we believe that great fashion should be accessible to everyone. Our carefully curated collection combines comfort, style, and affordability to bring you the best in modern clothing.</p>
+                    <p>Every piece in our collection is selected for its quality, durability, and timeless appeal. We work directly with manufacturers to ensure the highest standards while keeping prices fair.</p>
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+                <div class="features-grid">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4>Fast Shipping</h4>
+                        <p>Quick delivery to your doorstep</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4>Premium Quality</h4>
+                        <p>Only the finest materials</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <h4>Easy Returns</h4>
+                        <p>Hassle-free return policy</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>24/7 Support</h4>
+                        <p>Always here to help you</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>123 Fashion Street, Style City, SC 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@stylehub.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>StyleHub</h3>
+                    <p>Your premier destination for quality fashion. We bring you the latest trends in comfortable, stylish clothing.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="pages/shipping.html">Shipping Info</a></li>
+                        <li><a href="pages/returns.html">Returns</a></li>
+                        <li><a href="pages/size-guide.html">Size Guide</a></li>
+                        <li><a href="pages/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 StyleHub. All rights reserved. | Designed with ❤️ for fashion lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Product Image">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modalName">Product Name</h2>
+                    <div class="modal-price" id="modalPrice">$0.00</div>
+                    <p class="modal-description" id="modalDescription">Product description</p>
+                    
+                    <div class="modal-options">
+                        <div class="option-group">
+                            <label class="option-label">Size:</label>
+                            <select id="modalSize" class="option-select">
+                                <option value="">Select Size</option>
+                                <option value="S">Small (S)</option>
+                                <option value="M">Medium (M)</option>
+                                <option value="L">Large (L)</option>
+                                <option value="XL">Extra Large (XL)</option>
+                                <option value="XXL">XXL</option>
+                                <option value="28">28</option>
+                                <option value="30">30</option>
+                                <option value="32">32</option>
+                                <option value="34">34</option>
+                                <option value="36">36</option>
+                                <option value="38">38</option>
+                            </select>
+                        </div>
+                        
+                        <div class="option-group">
+                            <label class="option-label">Color:</label>
+                            <select id="modalColor" class="option-select">
+                                <option value="">Select Color</option>
+                                <option value="Black">Black</option>
+                                <option value="White">White</option>
+                                <option value="Navy">Navy</option>
+                                <option value="Gray">Gray</option>
+                                <option value="Blue">Blue</option>
+                                <option value="Red">Red</option>
+                                <option value="Green">Green</option>
+                                <option value="Khaki">Khaki</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-stock" id="modalStock">In Stock</div>
+                    
+                    <div class="modal-actions">
+                        <button class="whatsapp-btn" onclick="buyViaWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            Buy Now via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
